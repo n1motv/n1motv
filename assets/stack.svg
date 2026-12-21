@@ -40,7 +40,7 @@
   <!-- RUST -->
   <g class="c c1"><g>
     <rect width="590" height="290" rx="24" fill="url(#cd)" stroke="#fff" stroke-opacity=".10"/>
-    <rect width="590" height="4" clip-path="url(#cl)" fill="url(#gA)"/>
+    <path d="M1 36 V24 A23 23 0 0 1 24 1 H566 A23 23 0 0 1 589 24 V36" fill="none" stroke="url(#gA)" stroke-width="2.4" stroke-linecap="round"/>
     <g clip-path="inset(0 round 24px)"><circle cx="540" cy="30" r="130" fill="url(#ga)"/></g>
     <g class="bob"><circle cx="62" cy="64" r="28" fill="#f0b429" fill-opacity=".14" stroke="#f0b429" stroke-opacity=".4"/><text class="m" x="62" y="73" text-anchor="middle" font-size="24" font-weight="800" fill="#f0b429">Rs</text></g>
     <text x="108" y="62" class="ttl">Rust</text><text x="108" y="86" class="sub">Fast, safe, native</text>
@@ -59,7 +59,7 @@
   <!-- TYPESCRIPT -->
   <g transform="translate(610,0)"><g class="c c2">
     <rect width="590" height="290" rx="24" fill="url(#cd)" stroke="#fff" stroke-opacity=".10"/>
-    <rect width="590" height="4" clip-path="url(#cl)" fill="url(#gB)"/>
+    <path d="M1 36 V24 A23 23 0 0 1 24 1 H566 A23 23 0 0 1 589 24 V36" fill="none" stroke="url(#gB)" stroke-width="2.4" stroke-linecap="round"/>
     <g clip-path="inset(0 round 24px)"><circle cx="540" cy="30" r="130" fill="url(#gb)"/></g>
     <g class="bob" style="animation-delay:.6s"><circle cx="62" cy="64" r="28" fill="#7dd3fc" fill-opacity=".14" stroke="#7dd3fc" stroke-opacity=".4"/><text class="m" x="62" y="72" text-anchor="middle" font-size="22" font-weight="800" fill="#7dd3fc">TS</text></g>
     <text x="108" y="62" class="ttl">TypeScript</text><text x="108" y="86" class="sub">Products people actually use</text>
@@ -78,7 +78,7 @@
   <!-- SECURITY -->
   <g transform="translate(0,310)"><g class="c c3">
     <rect width="590" height="290" rx="24" fill="url(#cd)" stroke="#fff" stroke-opacity=".10"/>
-    <rect width="590" height="4" clip-path="url(#cl)" fill="url(#gC)"/>
+    <path d="M1 36 V24 A23 23 0 0 1 24 1 H566 A23 23 0 0 1 589 24 V36" fill="none" stroke="url(#gC)" stroke-width="2.4" stroke-linecap="round"/>
     <text x="32" y="56" class="ttl">Security</text><text x="32" y="80" class="sub">Pentesting, CTF, hardening</text>
     <g transform="translate(112,188)">
       <circle class="pl" r="46" fill="none" stroke="#6FD6A8" stroke-width="2"/><circle class="pl" r="46" fill="none" stroke="#6FD6A8" stroke-width="2" style="animation-delay:1.3s"/>
@@ -97,7 +97,7 @@
   <!-- INFRA -->
   <g transform="translate(610,310)"><g class="c c4">
     <rect width="590" height="290" rx="24" fill="url(#cd)" stroke="#fff" stroke-opacity=".10"/>
-    <rect width="590" height="4" clip-path="url(#cl)" fill="url(#gD)"/>
+    <path d="M1 36 V24 A23 23 0 0 1 24 1 H566 A23 23 0 0 1 589 24 V36" fill="none" stroke="url(#gD)" stroke-width="2.4" stroke-linecap="round"/>
     <text x="32" y="56" class="ttl">Infrastructure</text><text x="32" y="80" class="sub">A home lab that runs real services</text>
     <g stroke="#6FD6A8" stroke-opacity=".35" stroke-width="2" stroke-dasharray="5 6" fill="none"><path d="M118 168 H260"/><path d="M330 168 H452"/></g>
     <circle r="4.5" fill="#6FD6A8"><animateMotion dur="2.4s" repeatCount="indefinite" path="M118 168 H260"/></circle>
