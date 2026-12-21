@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Mohamed-Amine Ez-zaoui, developer and pentester. Rust, TypeScript, security.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#091012"/><stop offset="1" stop-color="#101c20"/></linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#bff3dc"/><stop offset="1" stop-color="#6FD6A8"/></linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6FD6A8"/><stop offset="1" stop-color="#4cc3d9"/></linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/></pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.55"/></filter>
+    <clipPath id="round"><rect width="1200" height="420" rx="26"/></clipPath>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}
+    .mono{font-family:'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',monospace}
+    @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    @keyframes drift1{0%,100%{transform:translate(0,0)}50%{transform:translate(90px,40px)}}
+    @keyframes drift2{0%,100%{transform:translate(0,0)}50%{transform:translate(-80px,-30px)}}
+    @keyframes line{0%{opacity:0;transform:translateY(10px)}6%,30%{opacity:1;transform:none}36%,100%{opacity:0;transform:translateY(-10px)}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+    @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    @keyframes pop{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+    .r1{animation:rise .8s .1s both cubic-bezier(.2,.8,.2,1)} .r2{animation:rise .8s .3s both cubic-bezier(.2,.8,.2,1)} .r3{animation:rise .8s .5s both cubic-bezier(.2,.8,.2,1)}
+    .a1{animation:drift1 14s ease-in-out infinite} .a2{animation:drift2 17s ease-in-out infinite}
+    .win{animation:float 6s ease-in-out infinite}
+    .t1{animation:line 12s 0s infinite both} .t2{animation:line 12s 4s infinite both} .t3{animation:line 12s 8s infinite both}
+    .live{animation:pulse 2s ease-in-out infinite}
+    .bar{transform-origin:0 0;transform-box:fill-box;animation:grow 1.6s 1s both cubic-bezier(.2,.8,.2,1)}
+    .chip1{transform-box:fill-box;transform-origin:center;animation:pop 3.2s 0s ease-in-out infinite}
+    .chip2{transform-box:fill-box;transform-origin:center;animation:pop 3.2s 1s ease-in-out infinite}
+    .chip3{transform-box:fill-box;transform-origin:center;animation:pop 3.2s 2s ease-in-out infinite}
+  </style>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <g filter="url(#blur)"><circle class="a1" cx="260" cy="120" r="150" fill="#6FD6A8" fill-opacity="0.32"/><circle class="a2" cx="980" cy="330" r="170" fill="#6d5df0" fill-opacity="0.30"/><circle class="a1" cx="720" cy="60" r="110" fill="#38bdf8" fill-opacity="0.20"/></g>
+    <rect width="1200" height="420" fill="url(#dots)"/>
+
+    <g class="r1"><rect x="64" y="70" width="318" height="34" rx="17" fill="#6FD6A8" fill-opacity="0.12" stroke="#6FD6A8" stroke-opacity="0.35"/>
+      <circle class="live" cx="86" cy="87" r="5" fill="#6FD6A8"/>
+      <text class="mono" x="102" y="92" font-size="14" fill="#bff3dc" letter-spacing="1">RUST · TYPESCRIPT · SECURITY</text></g>
+    <g class="r2"><text x="62" y="172" font-size="58" font-weight="800" fill="url(#name)" letter-spacing="-1.5">Mohamed-Amine</text>
+      <text x="62" y="236" font-size="58" font-weight="800" fill="url(#name)" letter-spacing="-1.5">Ez-zaoui</text></g>
+    <g class="r3">
+      <g class="t1"><text x="64" y="290" font-size="24" fill="#c9d8dc">I build fast, secure products.</text></g>
+      <g class="t2"><text x="64" y="290" font-size="24" fill="#c9d8dc">I break things so they stay unbroken.</text></g>
+      <g class="t3"><text x="64" y="290" font-size="24" fill="#c9d8dc">Developer by day, pentester by instinct.</text></g>
+      <rect x="64" y="322" width="150" height="4" rx="2" fill="url(#chip)" class="bar"/>
+    </g>
+
+    <g class="win" filter="url(#shadow)">
+      <g transform="translate(700,64)">
+        <rect width="420" height="318" rx="18" fill="#0f1a1d" stroke="#ffffff" stroke-opacity="0.10"/>
+        <rect width="420" height="44" rx="18" fill="#ffffff" fill-opacity="0.04"/>
+        <circle cx="26" cy="22" r="6" fill="#ff5f57"/><circle cx="46" cy="22" r="6" fill="#febc2e"/><circle cx="66" cy="22" r="6" fill="#28c840"/>
+        <rect x="140" y="13" width="140" height="18" rx="9" fill="#ffffff" fill-opacity="0.06"/>
+        <text class="mono" x="150" y="26" font-size="11" fill="#8fa5ab">postulo.eu</text>
+        <g transform="translate(24,64)">
+          <rect width="150" height="14" rx="7" fill="#ffffff" fill-opacity="0.85"/>
+          <rect y="24" width="230" height="9" rx="4.5" fill="#ffffff" fill-opacity="0.18"/>
+          <g transform="translate(0,56)">
+            <rect width="372" height="58" rx="12" fill="#ffffff" fill-opacity="0.05"/>
+            <rect x="16" y="14" width="150" height="10" rx="5" fill="#ffffff" fill-opacity="0.75"/><rect x="16" y="34" width="100" height="8" rx="4" fill="#ffffff" fill-opacity="0.22"/>
+            <g class="chip1"><rect x="310" y="14" width="46" height="30" rx="15" fill="#6FD6A8"/><text x="333" y="34" font-size="14" font-weight="800" text-anchor="middle" fill="#06231a">94</text></g>
+          </g>
+          <g transform="translate(0,124)">
+            <rect width="372" height="58" rx="12" fill="#ffffff" fill-opacity="0.05"/>
+            <rect x="16" y="14" width="120" height="10" rx="5" fill="#ffffff" fill-opacity="0.75"/><rect x="16" y="34" width="130" height="8" rx="4" fill="#ffffff" fill-opacity="0.22"/>
+            <g class="chip2"><rect x="310" y="14" width="46" height="30" rx="15" fill="#6FD6A8" fill-opacity="0.75"/><text x="333" y="34" font-size="14" font-weight="800" text-anchor="middle" fill="#06231a">88</text></g>
+          </g>
+          <g transform="translate(0,192)">
+            <rect width="372" height="42" rx="12" fill="#ffffff" fill-opacity="0.05"/>
+            <rect x="16" y="16" width="170" height="10" rx="5" fill="#ffffff" fill-opacity="0.45"/>
+            <g class="chip3"><rect x="310" y="6" width="46" height="30" rx="15" fill="#4cc3d9" fill-opacity="0.8"/><text x="333" y="26" font-size="14" font-weight="800" text-anchor="middle" fill="#04222a">81</text></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

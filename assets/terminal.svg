@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Terminal: whoami, Mohamed-Amine Ez-zaoui, developer and pentester. Stack: Rust, TypeScript, Python, C#, Kotlin.">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1214"/><stop offset="1" stop-color="#0f1b1f"/></linearGradient>
+  </defs>
+  <style>
+    text{font-family:'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',monospace;font-size:20px}
+    @keyframes t1{0%{clip-path:inset(0 100% 0 0)}4%,100%{clip-path:inset(0 0 0 0)}}
+    @keyframes t2{0%,8%{clip-path:inset(0 100% 0 0);opacity:0}9%{opacity:1}16%,100%{clip-path:inset(0 0 0 0);opacity:1}}
+    @keyframes t3{0%,22%{clip-path:inset(0 100% 0 0);opacity:0}23%{opacity:1}28%,100%{clip-path:inset(0 0 0 0);opacity:1}}
+    @keyframes t4{0%,32%{clip-path:inset(0 100% 0 0);opacity:0}33%{opacity:1}42%,100%{clip-path:inset(0 0 0 0);opacity:1}}
+    @keyframes t5{0%,48%{clip-path:inset(0 100% 0 0);opacity:0}49%{opacity:1}54%,100%{clip-path:inset(0 0 0 0);opacity:1}}
+    @keyframes t6{0%,58%{clip-path:inset(0 100% 0 0);opacity:0}59%{opacity:1}70%,100%{clip-path:inset(0 0 0 0);opacity:1}}
+    @keyframes caret{0%,49%{opacity:1}50%,100%{opacity:0}}
+    .l{animation-duration:14s;animation-iteration-count:infinite;animation-timing-function:steps(30,end)}
+    .l1{animation-name:t1}.l2{animation-name:t2}.l3{animation-name:t3}.l4{animation-name:t4}.l5{animation-name:t5}.l6{animation-name:t6}
+    .caret{animation:caret 1s infinite}
+    .p{fill:#6FD6A8}.o{fill:#d6e2e6}.d{fill:#7d939a}.k{fill:#f0b429}.b{fill:#7dd3fc}
+  </style>
+  <rect width="1200" height="300" rx="22" fill="url(#g)" stroke="#ffffff" stroke-opacity="0.10"/>
+  <rect width="1200" height="46" rx="22" fill="#ffffff" fill-opacity="0.04"/>
+  <circle cx="30" cy="23" r="7" fill="#ff5f57"/><circle cx="54" cy="23" r="7" fill="#febc2e"/><circle cx="78" cy="23" r="7" fill="#28c840"/>
+  <text x="600" y="29" text-anchor="middle" class="d" style="font-size:14px">n1motv@home: ~</text>
+  <g>
+    <g class="l l1"><text x="36" y="92"><tspan class="p">➜</tspan><tspan class="b"> ~ </tspan><tspan class="o">whoami</tspan></text></g>
+    <g class="l l2"><text x="36" y="124" class="o">Mohamed-Amine Ez-zaoui <tspan class="d">// developer, pentester, based in France</tspan></text></g>
+    <g class="l l3"><text x="36" y="164"><tspan class="p">➜</tspan><tspan class="b"> ~ </tspan><tspan class="o">cat stack.txt</tspan></text></g>
+    <g class="l l4"><text x="36" y="196"><tspan class="k">rust</tspan><tspan class="d"> · </tspan><tspan class="b">typescript</tspan><tspan class="d"> · </tspan><tspan class="p">python</tspan><tspan class="d"> · </tspan><tspan class="o">c#</tspan><tspan class="d"> · </tspan><tspan class="o">kotlin</tspan><tspan class="d"> · </tspan><tspan class="o">bash</tspan></text></g>
+    <g class="l l5"><text x="36" y="236"><tspan class="p">➜</tspan><tspan class="b"> ~ </tspan><tspan class="o">./ship --secure</tspan></text></g>
+    <g class="l l6"><text x="36" y="268"><tspan class="p">✔</tspan><tspan class="o"> postulo.eu is live</tspan><tspan class="d"> · </tspan><tspan class="p">✔</tspan><tspan class="o"> pi-monitor v2</tspan><tspan class="d"> · </tspan><tspan class="p">✔</tspan><tspan class="o"> self-hosted</tspan></text></g>
+    <rect class="caret" x="696" y="252" width="11" height="22" fill="#6FD6A8"/>
+  </g>
+</svg>
