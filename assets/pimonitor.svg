@@ -1,56 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="360" viewBox="0 0 590 360" role="img" aria-label="pi-monitor: monitor a Raspberry Pi from Windows, a phone or a browser. Rust and Tauri. Interface preview.">
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="400" viewBox="0 0 590 400" role="img" aria-label="pi-monitor interface preview: CPU, memory and temperature gauges with a live chart.">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1311"/><stop offset="1" stop-color="#14211c"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a110f"/><stop offset="1" stop-color="#13211b"/></linearGradient>
     <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6FD6A8"/><stop offset="1" stop-color="#4cc3d9"/></linearGradient>
-    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b429"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
-    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#6d5df0"/></linearGradient>
-    <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FD6A8" stop-opacity=".35"/><stop offset="1" stop-color="#6FD6A8" stop-opacity="0"/></linearGradient>
-    <filter id="blur"><feGaussianBlur stdDeviation="40"/></filter>
-    <clipPath id="r"><rect width="590" height="360" rx="22"/></clipPath>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#6d5df0"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b429"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+    <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FD6A8" stop-opacity=".32"/><stop offset="1" stop-color="#6FD6A8" stop-opacity="0"/></linearGradient>
+    <radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6FD6A8" stop-opacity=".26"/><stop offset="1" stop-color="#6FD6A8" stop-opacity="0"/></radialGradient>
+    <clipPath id="r"><rect width="590" height="400" rx="24"/></clipPath>
   </defs>
   <style>
-    text{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif}
-    .mono{font-family:'JetBrains Mono','Cascadia Code',Consolas,monospace}
-    @keyframes fill1{from{stroke-dashoffset:176}to{stroke-dashoffset:60}}
-    @keyframes fill2{from{stroke-dashoffset:176}to{stroke-dashoffset:96}}
-    @keyframes fill3{from{stroke-dashoffset:176}to{stroke-dashoffset:120}}
-    @keyframes breathe1{0%,100%{stroke-dashoffset:60}50%{stroke-dashoffset:76}}
-    @keyframes breathe2{0%,100%{stroke-dashoffset:96}50%{stroke-dashoffset:82}}
-    @keyframes breathe3{0%,100%{stroke-dashoffset:120}50%{stroke-dashoffset:108}}
-    @keyframes draw{to{stroke-dashoffset:0}}
-    @keyframes tick{0%,100%{opacity:1}50%{opacity:.35}}
-    .ring{fill:none;stroke-width:12;stroke-linecap:round;stroke-dasharray:176;transform:rotate(-90deg);transform-box:fill-box;transform-origin:center}
-    .a1{animation:fill1 1.6s .2s both cubic-bezier(.2,.8,.2,1),breathe1 6s 1.8s infinite ease-in-out}
-    .a2{animation:fill2 1.6s .4s both cubic-bezier(.2,.8,.2,1),breathe2 7s 2s infinite ease-in-out}
-    .a3{animation:fill3 1.6s .6s both cubic-bezier(.2,.8,.2,1),breathe3 8s 2.2s infinite ease-in-out}
-    .line{stroke-dasharray:700;stroke-dashoffset:700;animation:draw 2.4s .8s forwards ease-out}
-    .live{animation:tick 2s infinite}
+    text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+    .m{font-family:'Cascadia Code','JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace}
+    @keyframes f1{from{stroke-dashoffset:214}to{stroke-dashoffset:133}}
+    @keyframes f2{from{stroke-dashoffset:214}to{stroke-dashoffset:81}}
+    @keyframes f3{from{stroke-dashoffset:214}to{stroke-dashoffset:98}}
+    @keyframes b1{0%,100%{stroke-dashoffset:133}50%{stroke-dashoffset:150}}
+    @keyframes b2{0%,100%{stroke-dashoffset:81}50%{stroke-dashoffset:92}}
+    @keyframes b3{0%,100%{stroke-dashoffset:98}50%{stroke-dashoffset:84}}
+    @keyframes dr{to{stroke-dashoffset:0}}
+    @keyframes pu{0%,100%{opacity:1}50%{opacity:.3}}
+    @keyframes sl{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    .ring{fill:none;stroke-width:9;stroke-linecap:round;stroke-dasharray:214;transform:rotate(-90deg)}
+    .a1{animation:f1 1.6s .2s both cubic-bezier(.2,.8,.2,1),b1 6s 1.8s infinite ease-in-out}
+    .a2{animation:f2 1.6s .4s both cubic-bezier(.2,.8,.2,1),b2 7s 2s infinite ease-in-out}
+    .a3{animation:f3 1.6s .6s both cubic-bezier(.2,.8,.2,1),b3 8s 2.2s infinite ease-in-out}
+    .ln{stroke-dasharray:900;stroke-dashoffset:900;animation:dr 2.6s .8s forwards ease-out}
+    .live{animation:pu 2s infinite}
+    .up{animation:sl .7s both cubic-bezier(.2,.8,.2,1)}
   </style>
   <g clip-path="url(#r)">
-    <rect width="590" height="360" fill="url(#bg)"/>
-    <circle cx="60" cy="320" r="100" fill="#6FD6A8" fill-opacity=".22" filter="url(#blur)"/>
-    <rect width="590" height="360" rx="22" fill="none" stroke="#fff" stroke-opacity=".10"/>
+    <rect width="590" height="400" fill="url(#bg)"/><circle cx="60" cy="360" r="170" fill="url(#gl)"/>
+    <rect width="590" height="400" rx="24" fill="none" stroke="#fff" stroke-opacity=".12"/>
     <g transform="translate(26,24)">
-      <rect width="30" height="30" rx="9" fill="#6FD6A8" fill-opacity=".15" stroke="#6FD6A8" stroke-opacity=".5"/><rect x="8" y="9" width="14" height="12" rx="2" fill="none" stroke="#6FD6A8" stroke-width="2"/><circle cx="15" cy="15" r="2" fill="#6FD6A8"/>
-      <text x="42" y="22" font-size="20" font-weight="800" fill="#fff">pi-monitor</text>
-      <rect x="470" y="3" width="68" height="24" rx="12" fill="#6FD6A8" fill-opacity=".14" stroke="#6FD6A8" stroke-opacity=".4"/><circle class="live" cx="486" cy="15" r="4" fill="#6FD6A8"/><text x="496" y="19.5" font-size="12" font-weight="600" fill="#bff3dc">online</text>
+      <rect width="32" height="32" rx="10" fill="#6FD6A8" fill-opacity=".14" stroke="#6FD6A8" stroke-opacity=".5"/><rect x="8" y="9" width="16" height="14" rx="2.5" fill="none" stroke="#6FD6A8" stroke-width="2"/><circle cx="16" cy="16" r="2.4" fill="#6FD6A8"/>
+      <text x="46" y="22" font-size="20" font-weight="800" fill="#fff">pi-monitor</text>
+      <rect x="432" y="3" width="100" height="26" rx="13" fill="#6FD6A8" fill-opacity=".14" stroke="#6FD6A8" stroke-opacity=".4"/><circle class="live" cx="450" cy="16" r="4.5" fill="#6FD6A8"/><text x="462" y="21" font-size="12" font-weight="600" fill="#c8f7e2">en ligne</text>
     </g>
-    <g transform="translate(26,76)">
-      <g transform="translate(0,0)"><rect width="170" height="150" rx="14" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".07"/>
-        <g transform="translate(55,22)"><circle cx="30" cy="30" r="28" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="12"/><circle class="ring a1" cx="30" cy="30" r="28" stroke="url(#g1)"/></g>
-        <text x="85" y="128" text-anchor="middle" font-size="13" fill="#8fa5ab" class="mono">CPU</text></g>
-      <g transform="translate(184,0)"><rect width="170" height="150" rx="14" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".07"/>
-        <g transform="translate(55,22)"><circle cx="30" cy="30" r="28" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="12"/><circle class="ring a2" cx="30" cy="30" r="28" stroke="url(#g3)"/></g>
-        <text x="85" y="128" text-anchor="middle" font-size="13" fill="#8fa5ab" class="mono">RAM</text></g>
-      <g transform="translate(368,0)"><rect width="170" height="150" rx="14" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".07"/>
-        <g transform="translate(55,22)"><circle cx="30" cy="30" r="28" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="12"/><circle class="ring a3" cx="30" cy="30" r="28" stroke="url(#g2)"/></g>
-        <text x="85" y="128" text-anchor="middle" font-size="13" fill="#8fa5ab" class="mono">TEMP</text></g>
-    </g>
-    <g transform="translate(26,244)">
-      <rect width="538" height="88" rx="14" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".07"/>
-      <path d="M14 66 C50 40 74 70 110 52 C146 34 170 62 206 44 C242 26 266 58 302 40 C338 22 362 54 398 36 C434 18 470 50 524 28 L524 80 L14 80 Z" fill="url(#fill)"/>
-      <path class="line" d="M14 66 C50 40 74 70 110 52 C146 34 170 62 206 44 C242 26 266 58 302 40 C338 22 362 54 398 36 C434 18 470 50 524 28" fill="none" stroke="#6FD6A8" stroke-width="2.5" stroke-linecap="round"/>
-    </g>
-    <text x="564" y="352" text-anchor="end" font-size="11" fill="#6b8187">Aperçu de l’interface</text>
+    <g transform="translate(26,78)"><g class="up" style="animation-delay:0.10s"><rect width="170" height="150" rx="16" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".07"/>
+      <g transform="translate(85,64)"><circle r="34" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="9"/><circle class="ring a1" r="34" stroke="url(#g1)"/><text y="6" font-size="19" font-weight="800" fill="#fff" text-anchor="middle">38%</text></g>
+      <text class="m" x="85" y="126" font-size="12.5" fill="#dbe7ea" text-anchor="middle">CPU</text><text class="m" x="85" y="142" font-size="10.5" fill="#7d939a" text-anchor="middle">4 cores</text></g></g>
+    <g transform="translate(210,78)"><g class="up" style="animation-delay:0.41s"><rect width="170" height="150" rx="16" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".07"/>
+      <g transform="translate(85,64)"><circle r="34" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="9"/><circle class="ring a2" r="34" stroke="url(#g2)"/><text y="6" font-size="19" font-weight="800" fill="#fff" text-anchor="middle">62%</text></g>
+      <text class="m" x="85" y="126" font-size="12.5" fill="#dbe7ea" text-anchor="middle">RAM</text><text class="m" x="85" y="142" font-size="10.5" fill="#7d939a" text-anchor="middle">4 GB</text></g></g>
+    <g transform="translate(394,78)"><g class="up" style="animation-delay:0.71s"><rect width="170" height="150" rx="16" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".07"/>
+      <g transform="translate(85,64)"><circle r="34" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="9"/><circle class="ring a3" r="34" stroke="url(#g3)"/><text y="6" font-size="19" font-weight="800" fill="#fff" text-anchor="middle">54°C</text></g>
+      <text class="m" x="85" y="126" font-size="12.5" fill="#dbe7ea" text-anchor="middle">Température</text><text class="m" x="85" y="142" font-size="10.5" fill="#7d939a" text-anchor="middle">ventilé</text></g></g>
+    <g transform="translate(26,244)"><g class="up" style="animation-delay:.5s">
+      <rect width="538" height="118" rx="16" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".07"/>
+      <text class="m" x="18" y="26" font-size="12" fill="#dbe7ea">charge, dernière heure</text>
+      <g stroke="#fff" stroke-opacity=".06"><path d="M18 52H520"/><path d="M18 74H520"/><path d="M18 96H520"/></g>
+      <path d="M18 92 C60 70 84 98 126 80 C168 62 192 90 234 70 C276 50 300 84 342 62 C384 40 408 74 450 54 C478 42 500 60 520 48 L520 104 L18 104 Z" fill="url(#fl)"/>
+      <path class="ln" d="M18 92 C60 70 84 98 126 80 C168 62 192 90 234 70 C276 50 300 84 342 62 C384 40 408 74 450 54 C478 42 500 60 520 48" fill="none" stroke="#6FD6A8" stroke-width="2.6" stroke-linecap="round"/>
+    </g></g>
+    <text x="566" y="388" text-anchor="end" font-size="11" fill="#6b8187">Aperçu de l’interface</text>
   </g>
 </svg>

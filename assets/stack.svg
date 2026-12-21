@@ -1,63 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Strengths: Rust, TypeScript, Security, Infrastructure. Also Python, C#, Kotlin, Java, Bash, SQL.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Strengths. Rust with a code sample, TypeScript with a code sample, security checklist, infrastructure diagram from a Raspberry Pi through a Cloudflare tunnel to postulo.eu.">
   <defs>
-    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1b1f"/><stop offset="1" stop-color="#0b1417"/></linearGradient>
-    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6FD6A8"/><stop offset="1" stop-color="#4cc3d9"/></linearGradient>
-    <linearGradient id="ac2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#6d5df0"/></linearGradient>
-    <linearGradient id="ac3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f0b429"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
-    <linearGradient id="ac4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6FD6A8"/><stop offset="1" stop-color="#a3e635"/></linearGradient>
+    <linearGradient id="cd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101d21"/><stop offset="1" stop-color="#0a1316"/></linearGradient>
+    <linearGradient id="gA" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f0b429"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+    <linearGradient id="gB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#6d5df0"/></linearGradient>
+    <linearGradient id="gC" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6FD6A8"/><stop offset="1" stop-color="#a3e635"/></linearGradient>
+    <linearGradient id="gD" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6FD6A8"/><stop offset="1" stop-color="#4cc3d9"/></linearGradient>
+    <radialGradient id="ga" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f0b429" stop-opacity=".28"/><stop offset="1" stop-color="#f0b429" stop-opacity="0"/></radialGradient><radialGradient id="gb" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6d5df0" stop-opacity=".32"/><stop offset="1" stop-color="#6d5df0" stop-opacity="0"/></radialGradient><clipPath id="cc"><circle r="46"/></clipPath>
   </defs>
   <style>
-    text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}
-    .mono{font-family:'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',monospace}
-    @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-    @keyframes sweep{0%{transform:translateX(-120%)}60%,100%{transform:translateX(420%)}}
+    text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+    .m{font-family:'Cascadia Code','JetBrains Mono',Consolas,'SF Mono','DejaVu Sans Mono',monospace}
+    @keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
     @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-    @keyframes dash{to{stroke-dashoffset:0}}
-    .c{animation:rise .7s both cubic-bezier(.2,.8,.2,1)} .c1{animation-delay:.05s}.c2{animation-delay:.2s}.c3{animation-delay:.35s}.c4{animation-delay:.5s}.c5{animation-delay:.65s}
-    .sw{transform-box:fill-box;animation:sweep 5s 1s infinite ease-in-out}
-    .bob{animation:bob 4s ease-in-out infinite}
-    .ring{stroke-dasharray:200;stroke-dashoffset:200;animation:dash 1.8s .8s forwards cubic-bezier(.2,.8,.2,1)}
+    @keyframes cr{0%,50%{opacity:1}51%,100%{opacity:0}}
+    @keyframes ty{0%{clip-path:inset(0 100% 0 0)}12%,88%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}
+    @keyframes ck{0%,var(--s,10%){opacity:0;transform:translateX(-8px)}}
+    @keyframes sc{0%{transform:translateY(-50px);opacity:0}15%{opacity:.9}85%{opacity:.9}100%{transform:translateY(70px);opacity:0}}
+    @keyframes pl{0%{transform:scale(.6);opacity:.7}100%{transform:scale(1.7);opacity:0}}
+    @keyframes it{0%,var(--a,0%){opacity:0}}
+    .c{animation:rise .8s both cubic-bezier(.2,.8,.2,1)}.c1{animation-delay:.05s}.c2{animation-delay:.2s}.c3{animation-delay:.35s}.c4{animation-delay:.5s}
+    .bob{animation:bob 4.5s ease-in-out infinite}
+    .code{animation:ty 9s steps(40,end) infinite}
+    .cur{animation:cr 1s infinite}
+    .scan{animation:sc 3.2s ease-in-out infinite}
+    .pl{transform-box:fill-box;transform-origin:center;animation:pl 2.6s ease-out infinite}
     .ttl{font-size:30px;font-weight:800;fill:#fff;letter-spacing:-.5px}
     .sub{font-size:16px;fill:#9db1b7}
-    .tag{font-size:13px;fill:#d6e2e6}
+    .k{fill:#ff9d6c}.s{fill:#a3e8c4}.f{fill:#7dd3fc}.n{fill:#dbe7ea}.cm{fill:#6b8187}.v{fill:#b79cff}
+    .chk{opacity:0;animation:ck1 8s infinite}
+    @keyframes ck1{0%,8%{opacity:0;transform:translateX(-10px)}14%,92%{opacity:1;transform:none}100%{opacity:0}}
+    @keyframes ck2{0%,22%{opacity:0;transform:translateX(-10px)}28%,92%{opacity:1;transform:none}100%{opacity:0}}
+    @keyframes ck3{0%,36%{opacity:0;transform:translateX(-10px)}42%,92%{opacity:1;transform:none}100%{opacity:0}}
+    @keyframes ck4{0%,50%{opacity:0;transform:translateX(-10px)}56%,92%{opacity:1;transform:none}100%{opacity:0}}
+    .k2{animation-name:ck2}.k3{animation-name:ck3}.k4{animation-name:ck4}
+    .chip{fill:#fff;fill-opacity:.07;stroke:#fff;stroke-opacity:.10}
+    .tg{font-size:13px;fill:#d2e0e4}
   </style>
 
-  <g class="c c1"><rect x="0" y="0" width="580" height="250" rx="22" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.10"/>
-    <rect x="0" y="0" width="580" height="4" rx="2" fill="url(#ac3)" opacity=".9"/>
-    <g class="bob"><circle cx="64" cy="70" r="30" fill="#f0b429" fill-opacity="0.12"/><text x="64" y="80" text-anchor="middle" font-size="30" font-weight="800" fill="#f0b429" class="mono">Rs</text></g>
-    <text x="112" y="68" class="ttl">Rust</text><text x="112" y="92" class="sub">Fast, safe, native</text>
-    <text x="36" y="150" class="sub" style="fill:#d6e2e6;font-size:18px">pi-monitor: a Rust server and a Tauri desktop</text>
-    <text x="36" y="176" class="sub" style="fill:#d6e2e6;font-size:18px">app that watches a Raspberry Pi in real time.</text>
-    <g class="mono"><rect x="36" y="200" width="78" height="28" rx="14" fill="#ffffff" fill-opacity="0.07"/><text x="75" y="219" text-anchor="middle" class="tag">Tauri</text>
-    <rect x="124" y="200" width="70" height="28" rx="14" fill="#ffffff" fill-opacity="0.07"/><text x="159" y="219" text-anchor="middle" class="tag">CI/CD</text>
-    <rect x="204" y="200" width="98" height="28" rx="14" fill="#ffffff" fill-opacity="0.07"/><text x="253" y="219" text-anchor="middle" class="tag">Releases</text></g>
-  </g>
-
-  <g transform="translate(620,0)"><g class="c c2"><rect width="580" height="250" rx="22" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.10"/>
-    <rect width="580" height="4" rx="2" fill="url(#ac2)" opacity=".9"/>
-    <g class="bob" style="animation-delay:.6s"><circle cx="64" cy="70" r="30" fill="#7dd3fc" fill-opacity="0.12"/><text x="64" y="80" text-anchor="middle" font-size="26" font-weight="800" fill="#7dd3fc" class="mono">TS</text></g>
-    <text x="112" y="68" class="ttl">TypeScript</text><text x="112" y="92" class="sub">Products people actually use</text>
-    <text x="36" y="150" class="sub" style="fill:#d6e2e6;font-size:18px">Postulo: Next.js, React and Tailwind, with a</text>
-    <text x="36" y="176" class="sub" style="fill:#d6e2e6;font-size:18px">polished UI, light and dark themes, mobile first.</text>
-    <g class="mono"><rect x="36" y="200" width="84" height="28" rx="14" fill="#ffffff" fill-opacity="0.07"/><text x="78" y="219" text-anchor="middle" class="tag">Next.js</text>
-    <rect x="130" y="200" width="72" height="28" rx="14" fill="#ffffff" fill-opacity="0.07"/><text x="166" y="219" text-anchor="middle" class="tag">React</text>
-    <rect x="212" y="200" width="92" height="28" rx="14" fill="#ffffff" fill-opacity="0.07"/><text x="258" y="219" text-anchor="middle" class="tag">Tailwind</text>
-    <rect x="314" y="200" width="60" height="28" rx="14" fill="#ffffff" fill-opacity="0.07"/><text x="344" y="219" text-anchor="middle" class="tag">UX</text></g>
+  <!-- RUST -->
+  <g class="c c1"><g>
+    <rect width="590" height="290" rx="24" fill="url(#cd)" stroke="#fff" stroke-opacity=".10"/>
+    <rect width="590" height="4" rx="2" fill="url(#gA)"/>
+    <g clip-path="inset(0 round 24px)"><circle cx="540" cy="30" r="130" fill="url(#ga)"/></g>
+    <g class="bob"><circle cx="62" cy="64" r="28" fill="#f0b429" fill-opacity=".14" stroke="#f0b429" stroke-opacity=".4"/><text class="m" x="62" y="73" text-anchor="middle" font-size="24" font-weight="800" fill="#f0b429">Rs</text></g>
+    <text x="108" y="62" class="ttl">Rust</text><text x="108" y="86" class="sub">Fast, safe, native</text>
+    <rect x="28" y="116" width="534" height="112" rx="14" fill="#060d10" stroke="#fff" stroke-opacity=".07"/>
+    <g class="code"><text class="m" font-size="15.5">
+      <tspan x="48" y="144" class="k">async fn</tspan><tspan class="f"> watch</tspan><tspan class="n">(pi: &amp;Pi) -&gt; Result&lt;()&gt; {</tspan>
+      <tspan x="68" y="167" class="k">let</tspan><tspan class="n"> cpu = pi.</tspan><tspan class="f">cpu</tspan><tspan class="n">().</tspan><tspan class="f">await</tspan><tspan class="n">?;</tspan>
+      <tspan x="68" y="190" class="f">broadcast</tspan><tspan class="n">(</tspan><tspan class="s">"cpu"</tspan><tspan class="n">, cpu);</tspan><tspan class="cm">  // to every browser</tspan>
+      <tspan x="48" y="213" class="n">}</tspan></text></g>
+    <g class="m" font-size="13"><rect class="chip" x="28" y="240" width="76" height="30" rx="15"/><text class="tg m" x="66" y="260" text-anchor="middle">Tauri</text>
+      <rect class="chip" x="114" y="240" width="76" height="30" rx="15"/><text class="tg m" x="152" y="260" text-anchor="middle">Axum</text>
+      <rect class="chip" x="200" y="240" width="76" height="30" rx="15"/><text class="tg m" x="238" y="260" text-anchor="middle">CI/CD</text>
+      <rect class="chip" x="286" y="240" width="96" height="30" rx="15"/><text class="tg m" x="334" y="260" text-anchor="middle">Releases</text></g>
   </g></g>
 
-  <g transform="translate(0,270)"><g class="c c3"><rect width="580" height="130" rx="22" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.10"/>
-    <rect width="580" height="4" rx="2" fill="url(#ac4)" opacity=".9"/>
-    <g class="bob" style="animation-delay:1.2s"><circle cx="64" cy="62" r="30" fill="#6FD6A8" fill-opacity="0.12"/><path d="M64 40 L84 48 V66 C84 78 75 86 64 90 C53 86 44 78 44 66 V48 Z" fill="none" stroke="#6FD6A8" stroke-width="3" stroke-linejoin="round"/><path d="M55 65 l7 7 l13 -14" fill="none" stroke="#6FD6A8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-    <text x="112" y="58" class="ttl">Security</text>
-    <text x="112" y="84" class="sub" style="fill:#d6e2e6">Pentesting, CTF, auth and 2FA, SSRF and CSRF hardening.</text>
-    <text x="112" y="108" class="sub">Encryption at rest, rate limiting, threat modelling.</text>
+  <!-- TYPESCRIPT -->
+  <g transform="translate(610,0)"><g class="c c2">
+    <rect width="590" height="290" rx="24" fill="url(#cd)" stroke="#fff" stroke-opacity=".10"/>
+    <rect width="590" height="4" rx="2" fill="url(#gB)"/>
+    <g clip-path="inset(0 round 24px)"><circle cx="540" cy="30" r="130" fill="url(#gb)"/></g>
+    <g class="bob" style="animation-delay:.6s"><circle cx="62" cy="64" r="28" fill="#7dd3fc" fill-opacity=".14" stroke="#7dd3fc" stroke-opacity=".4"/><text class="m" x="62" y="72" text-anchor="middle" font-size="22" font-weight="800" fill="#7dd3fc">TS</text></g>
+    <text x="108" y="62" class="ttl">TypeScript</text><text x="108" y="86" class="sub">Products people actually use</text>
+    <rect x="28" y="116" width="534" height="112" rx="14" fill="#060d10" stroke="#fff" stroke-opacity=".07"/>
+    <g class="code" style="animation-delay:1.5s"><text class="m" font-size="15.5">
+      <tspan x="48" y="144" class="k">const</tspan><tspan class="n"> score = </tspan><tspan class="k">await</tspan><tspan class="f"> rank</tspan><tspan class="n">(offer, cv);</tspan>
+      <tspan x="48" y="167" class="k">if</tspan><tspan class="n"> (score &gt; </tspan><tspan class="v">80</tspan><tspan class="n">) </tspan><tspan class="f">tailorLetter</tspan><tspan class="n">(offer);</tspan>
+      <tspan x="48" y="190" class="k">export default</tspan><tspan class="f"> withAuth</tspan><tspan class="n">(handler);</tspan>
+      <tspan x="48" y="213" class="cm">// 2FA, rate limit, CSRF: on by default</tspan></text></g>
+    <g class="m" font-size="13"><rect class="chip" x="28" y="240" width="84" height="30" rx="15"/><text class="tg m" x="70" y="260" text-anchor="middle">Next.js</text>
+      <rect class="chip" x="122" y="240" width="76" height="30" rx="15"/><text class="tg m" x="160" y="260" text-anchor="middle">React</text>
+      <rect class="chip" x="208" y="240" width="92" height="30" rx="15"/><text class="tg m" x="254" y="260" text-anchor="middle">Tailwind</text>
+      <rect class="chip" x="310" y="240" width="76" height="30" rx="15"/><text class="tg m" x="348" y="260" text-anchor="middle">UI/UX</text></g>
   </g></g>
 
-  <g transform="translate(620,270)"><g class="c c4"><rect width="580" height="130" rx="22" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.10"/>
-    <rect width="580" height="4" rx="2" fill="url(#ac)" opacity=".9"/>
-    <g class="bob" style="animation-delay:1.8s"><circle cx="64" cy="62" r="30" fill="#4cc3d9" fill-opacity="0.12"/><rect x="46" y="46" width="36" height="12" rx="3" fill="none" stroke="#4cc3d9" stroke-width="3"/><rect x="46" y="64" width="36" height="12" rx="3" fill="none" stroke="#4cc3d9" stroke-width="3"/><circle cx="54" cy="52" r="1.8" fill="#4cc3d9"/><circle cx="54" cy="70" r="1.8" fill="#4cc3d9"/></g>
-    <text x="112" y="58" class="ttl">Infrastructure</text>
-    <text x="112" y="84" class="sub" style="fill:#d6e2e6">Docker, Linux, Cloudflare Tunnel, Tailscale, GitHub Actions.</text>
-    <text x="112" y="108" class="sub">A self-hosted lab running real services, with backups.</text>
-  </g>
-</g></svg>
+  <!-- SECURITY -->
+  <g transform="translate(0,310)"><g class="c c3">
+    <rect width="590" height="290" rx="24" fill="url(#cd)" stroke="#fff" stroke-opacity=".10"/>
+    <rect width="590" height="4" rx="2" fill="url(#gC)"/>
+    <text x="32" y="56" class="ttl">Security</text><text x="32" y="80" class="sub">Pentesting, CTF, hardening</text>
+    <g transform="translate(112,188)">
+      <circle class="pl" r="46" fill="none" stroke="#6FD6A8" stroke-width="2"/><circle class="pl" r="46" fill="none" stroke="#6FD6A8" stroke-width="2" style="animation-delay:1.3s"/>
+      <circle r="46" fill="#6FD6A8" fill-opacity=".08" stroke="#6FD6A8" stroke-opacity=".35"/>
+      <g class="bob"><path d="M0 -28 L24 -18 V2 C24 18 12 28 0 34 C-12 28 -24 18 -24 2 V-18 Z" fill="#0a1316" stroke="#6FD6A8" stroke-width="3" stroke-linejoin="round"/><path d="M-11 2 l8 8 l15 -17" fill="none" stroke="#6FD6A8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <g clip-path="url(#cc)"><rect class="scan" x="-46" y="-3" width="92" height="3" fill="#6FD6A8" fill-opacity=".9"/></g>
+    </g>
+    <g class="m" font-size="15">
+      <g class="chk" style="animation-duration:8s"><text x="226" y="132" fill="#6FD6A8">✔</text><text x="250" y="132" fill="#dbe7ea">Argon2id password hashing</text></g>
+      <g class="chk k2" style="animation-duration:8s;animation-name:ck2"><text x="226" y="166" fill="#6FD6A8">✔</text><text x="250" y="166" fill="#dbe7ea">2FA (TOTP) and sessions</text></g>
+      <g class="chk k3" style="animation-duration:8s;animation-name:ck3"><text x="226" y="200" fill="#6FD6A8">✔</text><text x="250" y="200" fill="#dbe7ea">AES-GCM encryption at rest</text></g>
+      <g class="chk k4" style="animation-duration:8s;animation-name:ck4"><text x="226" y="234" fill="#6FD6A8">✔</text><text x="250" y="234" fill="#dbe7ea">CSRF · SSRF · rate limiting</text></g>
+    </g>
+  </g></g>
+
+  <!-- INFRA -->
+  <g transform="translate(610,310)"><g class="c c4">
+    <rect width="590" height="290" rx="24" fill="url(#cd)" stroke="#fff" stroke-opacity=".10"/>
+    <rect width="590" height="4" rx="2" fill="url(#gD)"/>
+    <text x="32" y="56" class="ttl">Infrastructure</text><text x="32" y="80" class="sub">A home lab that runs real services</text>
+    <g stroke="#6FD6A8" stroke-opacity=".35" stroke-width="2" stroke-dasharray="5 6" fill="none"><path d="M118 168 H260"/><path d="M330 168 H452"/></g>
+    <circle r="4.5" fill="#6FD6A8"><animateMotion dur="2.4s" repeatCount="indefinite" path="M118 168 H260"/></circle>
+    <circle r="4.5" fill="#4cc3d9"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M330 168 H452"/></circle>
+    <g transform="translate(60,128)"><rect width="76" height="80" rx="16" fill="#6FD6A8" fill-opacity=".10" stroke="#6FD6A8" stroke-opacity=".45"/><rect x="18" y="20" width="40" height="28" rx="4" fill="none" stroke="#6FD6A8" stroke-width="2.4"/><circle cx="38" cy="34" r="4" fill="#6FD6A8"/><text class="m" x="38" y="68" text-anchor="middle" font-size="12" fill="#dbe7ea">Pi</text></g>
+    <g transform="translate(257,128)"><rect width="76" height="80" rx="16" fill="#f0b429" fill-opacity=".10" stroke="#f0b429" stroke-opacity=".45"/><path d="M22 44 a10 10 0 0 1 10 -10 a13 13 0 0 1 25 3 a8 8 0 0 1 -1 16 H26 a8 8 0 0 1 -4 -9Z" fill="none" stroke="#f0b429" stroke-width="2.4" stroke-linejoin="round"/><text class="m" x="38" y="70" text-anchor="middle" font-size="11" fill="#dbe7ea">Tunnel</text></g>
+    <g transform="translate(454,128)"><rect width="76" height="80" rx="16" fill="#7dd3fc" fill-opacity=".10" stroke="#7dd3fc" stroke-opacity=".45"/><circle cx="38" cy="38" r="15" fill="none" stroke="#7dd3fc" stroke-width="2.4"/><ellipse cx="38" cy="38" rx="6.5" ry="15" fill="none" stroke="#7dd3fc" stroke-width="2"/><path d="M23 38 H53" stroke="#7dd3fc" stroke-width="2"/><text class="m" x="38" y="70" text-anchor="middle" font-size="10.5" fill="#dbe7ea">postulo.eu</text></g>
+    <g class="m" font-size="12.5"><rect class="chip" x="32" y="236" width="74" height="30" rx="15"/><text class="tg m" x="69" y="256" text-anchor="middle">Docker</text>
+      <rect class="chip" x="116" y="236" width="74" height="30" rx="15"/><text class="tg m" x="153" y="256" text-anchor="middle">Linux</text>
+      <rect class="chip" x="200" y="236" width="94" height="30" rx="15"/><text class="tg m" x="247" y="256" text-anchor="middle">Tailscale</text>
+      <rect class="chip" x="304" y="236" width="88" height="30" rx="15"/><text class="tg m" x="348" y="256" text-anchor="middle">Pi-hole</text>
+      <rect class="chip" x="402" y="236" width="124" height="30" rx="15"/><text class="tg m" x="464" y="256" text-anchor="middle">GitHub Actions</text></g>
+  </g></g>
+</svg>

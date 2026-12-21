@@ -43,10 +43,4 @@ Watch a Raspberry Pi from Windows, a phone or any browser. A Rust server and a T
 
 <br>
 
-<div align="center">
-
-**Open to collaborations, freelance work and security-focused roles.**
-
-<a href="mailto:ezzaouimohamedamine@gmail.com"><img src="https://img.shields.io/badge/Say_hello-ezzaouimohamedamine%40gmail.com-6FD6A8?style=for-the-badge&logo=gmail&logoColor=0b1417&labelColor=0b1417" alt="E-mail"></a>
-
-</div>
+<a href="mailto:ezzaouimohamedamine@gmail.com"><img src="assets/footer.svg" alt="Let's build something secure. Collaborations, freelance work and security-focused roles." width="100%"></a>

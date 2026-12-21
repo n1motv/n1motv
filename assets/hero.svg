@@ -1,78 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Mohamed-Amine Ez-zaoui, developer and pentester. Rust, TypeScript, security.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="Mohamed-Amine Ez-zaoui, developer and pentester. Rust, TypeScript, security.">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#091012"/><stop offset="1" stop-color="#101c20"/></linearGradient>
-    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#bff3dc"/><stop offset="1" stop-color="#6FD6A8"/></linearGradient>
-    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6FD6A8"/><stop offset="1" stop-color="#4cc3d9"/></linearGradient>
-    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/></pattern>
-    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
-    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.55"/></filter>
-    <clipPath id="round"><rect width="1200" height="420" rx="26"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060b0d"/><stop offset="1" stop-color="#0e1a1f"/></linearGradient>
+    <linearGradient id="nm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c8f7e2"/><stop offset="1" stop-color="#6FD6A8"/></linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6FD6A8"/><stop offset="1" stop-color="#4cc3d9"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".10"/><stop offset="1" stop-color="#ffffff" stop-opacity=".03"/></linearGradient>
+    <radialGradient id="fade" cx=".5" cy=".5" r=".7"><stop offset=".3" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="gm"><rect width="1200" height="460" fill="url(#fade)"/></mask>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#6FD6A8" stroke-opacity=".10"/></pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#000" flood-opacity=".6"/></filter>
+    <clipPath id="rr"><rect width="1200" height="460" rx="28"/></clipPath>
   </defs>
   <style>
-    text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}
-    .mono{font-family:'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',monospace}
-    @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-    @keyframes drift1{0%,100%{transform:translate(0,0)}50%{transform:translate(90px,40px)}}
-    @keyframes drift2{0%,100%{transform:translate(0,0)}50%{transform:translate(-80px,-30px)}}
-    @keyframes line{0%{opacity:0;transform:translateY(10px)}6%,30%{opacity:1;transform:none}36%,100%{opacity:0;transform:translateY(-10px)}}
-    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-    @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-    @keyframes pop{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
-    .r1{animation:rise .8s .1s both cubic-bezier(.2,.8,.2,1)} .r2{animation:rise .8s .3s both cubic-bezier(.2,.8,.2,1)} .r3{animation:rise .8s .5s both cubic-bezier(.2,.8,.2,1)}
-    .a1{animation:drift1 14s ease-in-out infinite} .a2{animation:drift2 17s ease-in-out infinite}
-    .win{animation:float 6s ease-in-out infinite}
-    .t1{animation:line 12s 0s infinite both} .t2{animation:line 12s 4s infinite both} .t3{animation:line 12s 8s infinite both}
-    .live{animation:pulse 2s ease-in-out infinite}
-    .bar{transform-origin:0 0;transform-box:fill-box;animation:grow 1.6s 1s both cubic-bezier(.2,.8,.2,1)}
-    .chip1{transform-box:fill-box;transform-origin:center;animation:pop 3.2s 0s ease-in-out infinite}
-    .chip2{transform-box:fill-box;transform-origin:center;animation:pop 3.2s 1s ease-in-out infinite}
-    .chip3{transform-box:fill-box;transform-origin:center;animation:pop 3.2s 2s ease-in-out infinite}
+    text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+    .m{font-family:'Cascadia Code','JetBrains Mono',Consolas,'SF Mono','DejaVu Sans Mono',monospace}
+    @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    @keyframes d1{0%,100%{transform:translate(0,0)}50%{transform:translate(100px,50px)}}
+    @keyframes d2{0%,100%{transform:translate(0,0)}50%{transform:translate(-90px,-40px)}}
+    @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+    @keyframes fl2{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+    @keyframes ln{0%{opacity:0;transform:translateY(12px)}5%,30%{opacity:1;transform:none}36%,100%{opacity:0;transform:translateY(-12px)}}
+    @keyframes pu{0%,100%{opacity:1}50%{opacity:.3}}
+    @keyframes dr{to{stroke-dashoffset:0}}
+    @keyframes gr{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    @keyframes sc{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+    .r1{animation:rise .9s .1s both cubic-bezier(.2,.8,.2,1)}.r2{animation:rise .9s .3s both cubic-bezier(.2,.8,.2,1)}.r3{animation:rise .9s .5s both cubic-bezier(.2,.8,.2,1)}.r4{animation:rise .9s .7s both cubic-bezier(.2,.8,.2,1)}
+    .b1{animation:d1 15s ease-in-out infinite}.b2{animation:d2 18s ease-in-out infinite}
+    .f1{animation:fl 6s ease-in-out infinite}.f2{animation:fl2 7s ease-in-out infinite}.f3{animation:fl 8s 1s ease-in-out infinite}
+    .t1{animation:ln 12s 0s infinite both}.t2{animation:ln 12s 4s infinite both}.t3{animation:ln 12s 8s infinite both}
+    .live{animation:pu 2s infinite}
+    .ring{fill:none;stroke-linecap:round;stroke-dasharray:157;stroke-dashoffset:157;transform:rotate(-90deg);transform-box:fill-box;transform-origin:center;animation:dr 1.8s 1s forwards cubic-bezier(.2,.8,.2,1)}
+    .bar{transform-origin:0 50%;transform-box:fill-box;animation:gr 1.4s 1.2s both cubic-bezier(.2,.8,.2,1)}
+    .pop{transform-box:fill-box;transform-origin:center;animation:sc 3.4s ease-in-out infinite}
   </style>
-  <g clip-path="url(#round)">
-    <rect width="1200" height="420" fill="url(#bg)"/>
-    <g filter="url(#blur)"><circle class="a1" cx="260" cy="120" r="150" fill="#6FD6A8" fill-opacity="0.32"/><circle class="a2" cx="980" cy="330" r="170" fill="#6d5df0" fill-opacity="0.30"/><circle class="a1" cx="720" cy="60" r="110" fill="#38bdf8" fill-opacity="0.20"/></g>
-    <rect width="1200" height="420" fill="url(#dots)"/>
-
-    <g class="r1"><rect x="64" y="70" width="318" height="34" rx="17" fill="#6FD6A8" fill-opacity="0.12" stroke="#6FD6A8" stroke-opacity="0.35"/>
-      <circle class="live" cx="86" cy="87" r="5" fill="#6FD6A8"/>
-      <text class="mono" x="102" y="92" font-size="14" fill="#bff3dc" letter-spacing="1">RUST · TYPESCRIPT · SECURITY</text></g>
-    <g class="r2"><text x="62" y="172" font-size="58" font-weight="800" fill="url(#name)" letter-spacing="-1.5">Mohamed-Amine</text>
-      <text x="62" y="236" font-size="58" font-weight="800" fill="url(#name)" letter-spacing="-1.5">Ez-zaoui</text></g>
-    <g class="r3">
-      <g class="t1"><text x="64" y="290" font-size="24" fill="#c9d8dc">I build fast, secure products.</text></g>
-      <g class="t2"><text x="64" y="290" font-size="24" fill="#c9d8dc">I break things so they stay unbroken.</text></g>
-      <g class="t3"><text x="64" y="290" font-size="24" fill="#c9d8dc">Developer by day, pentester by instinct.</text></g>
-      <rect x="64" y="322" width="150" height="4" rx="2" fill="url(#chip)" class="bar"/>
+  <g clip-path="url(#rr)">
+    <rect width="1200" height="460" fill="url(#bg)"/>
+    <g filter="url(#blur)">
+      <circle class="b1" cx="230" cy="110" r="160" fill="#6FD6A8" fill-opacity=".34"/>
+      <circle class="b2" cx="960" cy="360" r="180" fill="#6d5df0" fill-opacity=".32"/>
+      <circle class="b1" cx="700" cy="40" r="120" fill="#38bdf8" fill-opacity=".22"/>
+      <circle class="b2" cx="120" cy="420" r="110" fill="#f0b429" fill-opacity=".12"/>
     </g>
+    <rect width="1200" height="460" fill="url(#grid)" mask="url(#gm)"/>
 
-    <g class="win" filter="url(#shadow)">
-      <g transform="translate(700,64)">
-        <rect width="420" height="318" rx="18" fill="#0f1a1d" stroke="#ffffff" stroke-opacity="0.10"/>
-        <rect width="420" height="44" rx="18" fill="#ffffff" fill-opacity="0.04"/>
-        <circle cx="26" cy="22" r="6" fill="#ff5f57"/><circle cx="46" cy="22" r="6" fill="#febc2e"/><circle cx="66" cy="22" r="6" fill="#28c840"/>
-        <rect x="140" y="13" width="140" height="18" rx="9" fill="#ffffff" fill-opacity="0.06"/>
-        <text class="mono" x="150" y="26" font-size="11" fill="#8fa5ab">postulo.eu</text>
-        <g transform="translate(24,64)">
-          <rect width="150" height="14" rx="7" fill="#ffffff" fill-opacity="0.85"/>
-          <rect y="24" width="230" height="9" rx="4.5" fill="#ffffff" fill-opacity="0.18"/>
-          <g transform="translate(0,56)">
-            <rect width="372" height="58" rx="12" fill="#ffffff" fill-opacity="0.05"/>
-            <rect x="16" y="14" width="150" height="10" rx="5" fill="#ffffff" fill-opacity="0.75"/><rect x="16" y="34" width="100" height="8" rx="4" fill="#ffffff" fill-opacity="0.22"/>
-            <g class="chip1"><rect x="310" y="14" width="46" height="30" rx="15" fill="#6FD6A8"/><text x="333" y="34" font-size="14" font-weight="800" text-anchor="middle" fill="#06231a">94</text></g>
+    <g class="r1"><rect x="64" y="64" width="330" height="36" rx="18" fill="#6FD6A8" fill-opacity=".10" stroke="#6FD6A8" stroke-opacity=".35"/>
+      <circle class="live" cx="87" cy="82" r="5" fill="#6FD6A8"/>
+      <text class="m" x="104" y="87" font-size="13.5" fill="#c8f7e2" letter-spacing="1.2">RUST · TYPESCRIPT · PENTEST</text></g>
+    <g class="r2">
+      <text x="62" y="178" font-size="66" font-weight="800" fill="url(#nm)" letter-spacing="-2">Mohamed-Amine</text>
+      <text x="62" y="248" font-size="66" font-weight="800" fill="url(#nm)" letter-spacing="-2">Ez-zaoui</text></g>
+    <g class="r3">
+      <g class="t1"><text x="64" y="304" font-size="26" fill="#d2e0e4">I build fast, secure products.</text></g>
+      <g class="t2"><text x="64" y="304" font-size="26" fill="#d2e0e4">I break things so they stay unbroken.</text></g>
+      <g class="t3"><text x="64" y="304" font-size="26" fill="#d2e0e4">Developer by day, pentester by instinct.</text></g>
+    </g>
+    <g class="r4"><rect x="64" y="340" width="190" height="5" rx="2.5" fill="url(#mint)" class="bar"/>
+      <g class="m" font-size="13"><rect x="64" y="372" width="108" height="30" rx="15" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".12"/><text x="118" y="392" text-anchor="middle" fill="#d2e0e4">France</text>
+      <rect x="182" y="372" width="108" height="30" rx="15" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".12"/><text x="236" y="392" text-anchor="middle" fill="#d2e0e4">Morocco</text>
+      <rect x="300" y="372" width="108" height="30" rx="15" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".12"/><text x="354" y="392" text-anchor="middle" fill="#d2e0e4">MIAGE</text></g></g>
+
+    <g class="f1" filter="url(#sh)">
+      <g transform="translate(660,60)">
+        <rect width="470" height="320" rx="20" fill="#0d171a" stroke="#fff" stroke-opacity=".12"/>
+        <rect width="470" height="46" rx="20" fill="url(#glass)"/>
+        <circle cx="26" cy="23" r="6" fill="#ff5f57"/><circle cx="46" cy="23" r="6" fill="#febc2e"/><circle cx="66" cy="23" r="6" fill="#28c840"/>
+        <rect x="150" y="13" width="170" height="20" rx="10" fill="#fff" fill-opacity=".06"/><text class="m" x="235" y="27" font-size="11.5" fill="#93a9af" text-anchor="middle">postulo.eu/offres</text>
+        <rect x="0" y="46" width="62" height="274" fill="#fff" fill-opacity=".025"/>
+        <rect x="16" y="64" width="30" height="30" rx="9" fill="url(#mint)"/><text x="31" y="85" font-size="18" font-weight="900" fill="#06231a" text-anchor="middle">P</text>
+        <g fill="#fff" fill-opacity=".16"><rect x="18" y="116" width="26" height="6" rx="3"/><rect x="18" y="140" width="26" height="6" rx="3"/><rect x="18" y="164" width="26" height="6" rx="3"/></g>
+        <rect x="18" y="116" width="26" height="6" rx="3" fill="#6FD6A8"/>
+        <g transform="translate(84,62)">
+          <rect width="150" height="13" rx="6.5" fill="#fff" fill-opacity=".88"/><rect y="22" width="220" height="8" rx="4" fill="#fff" fill-opacity=".2"/>
+          <g transform="translate(262,-6)"><circle cx="26" cy="26" r="25" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="7"/><circle class="ring" cx="26" cy="26" r="25" stroke="url(#mint)" stroke-width="7" style="stroke-dasharray:157;--o:0"/><text x="26" y="31" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">94</text></g>
+          <g transform="translate(0,70)">
+            <rect width="360" height="54" rx="13" fill="#6FD6A8" fill-opacity=".10" stroke="#6FD6A8" stroke-opacity=".5"/>
+            <circle cx="28" cy="27" r="13" fill="#6FD6A8" fill-opacity=".25"/><rect x="52" y="14" width="130" height="9" rx="4.5" fill="#fff" fill-opacity=".85"/><rect x="52" y="32" width="86" height="7" rx="3.5" fill="#fff" fill-opacity=".25"/>
+            <g class="pop"><rect x="270" y="12" width="76" height="30" rx="15" fill="#6FD6A8"/><text x="308" y="32" font-size="13" font-weight="800" fill="#06231a" text-anchor="middle">CV adapté</text></g>
           </g>
-          <g transform="translate(0,124)">
-            <rect width="372" height="58" rx="12" fill="#ffffff" fill-opacity="0.05"/>
-            <rect x="16" y="14" width="120" height="10" rx="5" fill="#ffffff" fill-opacity="0.75"/><rect x="16" y="34" width="130" height="8" rx="4" fill="#ffffff" fill-opacity="0.22"/>
-            <g class="chip2"><rect x="310" y="14" width="46" height="30" rx="15" fill="#6FD6A8" fill-opacity="0.75"/><text x="333" y="34" font-size="14" font-weight="800" text-anchor="middle" fill="#06231a">88</text></g>
-          </g>
-          <g transform="translate(0,192)">
-            <rect width="372" height="42" rx="12" fill="#ffffff" fill-opacity="0.05"/>
-            <rect x="16" y="16" width="170" height="10" rx="5" fill="#ffffff" fill-opacity="0.45"/>
-            <g class="chip3"><rect x="310" y="6" width="46" height="30" rx="15" fill="#4cc3d9" fill-opacity="0.8"/><text x="333" y="26" font-size="14" font-weight="800" text-anchor="middle" fill="#04222a">81</text></g>
-          </g>
+          <g transform="translate(0,134)"><rect width="360" height="54" rx="13" fill="#fff" fill-opacity=".05"/><circle cx="28" cy="27" r="13" fill="#7dd3fc" fill-opacity=".25"/><rect x="52" y="14" width="110" height="9" rx="4.5" fill="#fff" fill-opacity=".7"/><rect x="52" y="32" width="96" height="7" rx="3.5" fill="#fff" fill-opacity=".22"/><rect x="298" y="12" width="48" height="30" rx="15" fill="#7dd3fc" fill-opacity=".85"/><text x="322" y="32" font-size="14" font-weight="800" fill="#04222a" text-anchor="middle">88</text></g>
+          <g transform="translate(0,198)"><rect width="360" height="54" rx="13" fill="#fff" fill-opacity=".05"/><circle cx="28" cy="27" r="13" fill="#f0b429" fill-opacity=".25"/><rect x="52" y="14" width="150" height="9" rx="4.5" fill="#fff" fill-opacity=".55"/><rect x="52" y="32" width="70" height="7" rx="3.5" fill="#fff" fill-opacity=".2"/><rect x="298" y="12" width="48" height="30" rx="15" fill="#f0b429" fill-opacity=".85"/><text x="322" y="32" font-size="14" font-weight="800" fill="#2a1c00" text-anchor="middle">81</text></g>
         </g>
       </g>
     </g>
+    <g class="f2" filter="url(#sh)"><g transform="translate(540,292)">
+      <rect width="236" height="76" rx="16" fill="#0f1d21" stroke="#6FD6A8" stroke-opacity=".4"/>
+      <circle cx="38" cy="38" r="22" fill="#6FD6A8" fill-opacity=".14"/>
+      <path d="M38 24 L52 30 V41 C52 49 46 54 38 57 C30 54 24 49 24 41 V30 Z" fill="none" stroke="#6FD6A8" stroke-width="2.6" stroke-linejoin="round"/><path d="M31 40 l5 5 l9 -10" fill="none" stroke="#6FD6A8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="74" y="34" font-size="15" font-weight="700" fill="#fff">Hardened</text><text class="m" x="74" y="54" font-size="12" fill="#8fa5ab">2FA · AES-GCM · CSP</text>
+    </g></g>
+    <g class="f3" filter="url(#sh)"><g transform="translate(1000,330)">
+      <rect width="170" height="64" rx="16" fill="#1a1410" stroke="#f0b429" stroke-opacity=".45"/>
+      <circle cx="34" cy="32" r="18" fill="#f0b429" fill-opacity=".16"/><text class="m" x="34" y="38" font-size="15" font-weight="800" fill="#f0b429" text-anchor="middle">Rs</text>
+      <text class="m" x="62" y="29" font-size="12" fill="#d8c79a">cargo build</text><text class="m" x="62" y="47" font-size="12" fill="#6FD6A8">✔ finished</text>
+    </g></g>
   </g>
 </svg>
